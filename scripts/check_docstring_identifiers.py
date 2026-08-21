@@ -54,6 +54,9 @@ EXEMPT = {
     # gate scripts and source-paper labels
     "validate_current_state", "check_print_axioms", "check_print_axioms.py",
     "Proposition_8",
+    # the off-root facade allowlist inside check_print_axioms.py, cited by the
+    # module whose presence on it is the thing that needs explaining
+    "OFF_ROOT_FACADES",
     # names bound inside a proof, referred to by the surrounding prose
     "sigma_abc", "not_covers",
     # names a docstring deliberately says the atlas does NOT use
