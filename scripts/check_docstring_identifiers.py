@@ -48,6 +48,9 @@ EXEMPT = {
     "No_Free_Lunch_ML", "qaryEntropy_def",
     # Mathlib lemmas and tactic-local names discussed in prose
     "klDiv_eq_zero_iff", "Finset.sum_fiberwise", "kraft_mcmillan_inequality",
+    # cited by a vendored docstring (AISafetyAtlas/Upstream/Debate/Prob/Pmf.lean)
+    # as the Mathlib lemma its primed variant restates
+    "PMF.pure_apply",
     # gate scripts and source-paper labels
     "validate_current_state", "check_print_axioms", "check_print_axioms.py",
     "Proposition_8",
